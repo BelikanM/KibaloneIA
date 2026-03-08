@@ -1,0 +1,13 @@
+# Environnement et IDE
+environment/
+.vscode/
+.history/
+
+# Modèles lourds
+models--facebook--sam2.1-hiera-large/
+models--google--vit-base-patch16-224/
+models--openai--clip-vit-base-patch32/
+
+# RAG si tu veux aussi l’ignorer
+rag_notes/
+rag_store/
